@@ -129,7 +129,7 @@ for x in tothefiles:
 	elif ext == '.mp3':
 		shutil.move(yes,f"C:\\Users\\{username}\\Downloads\\mp3")
 	elif ext == '.mp4':
-		shutil.move(yes,f"C:\\Users\\{username}\\Downloads\\niggars")
+		shutil.move(yes,f"C:\\Users\\{username}\\Downloads\\vedio")
 
 	
 	
